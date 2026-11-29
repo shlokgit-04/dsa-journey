@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from day44.lc278_first_bad_version import Solution as BadVersion, BAD_VERSION
 from day44.lc153_find_minimum_in_rotated_sorted_array import Solution as FindMin
+from day44.lc290_word_pattern import Solution as WordPattern
 
 
 def test_278_first_bad_version():
@@ -35,4 +36,14 @@ def test_153_find_minimum():
     assert sol.findMin([5, 1, 2, 3, 4]) == 1
     # Rotation point right at the start.
     assert sol.findMin([3, 1, 2]) == 1
+
+def test_290_word_pattern():
+    sol = WordPattern()
+    assert sol.wordPattern("abba", "dog cat cat dog") is True
+    assert sol.wordPattern("abba", "dog cat cat fish") is False
+    assert sol.wordPattern("aaaa", "dog cat cat dog") is False
+    assert sol.wordPattern("abba", "dog dog dog dog") is False
+    assert sol.wordPattern("abc", "dog cat") is False
+    assert sol.wordPattern("a", "dog") is True
+    assert sol.wordPattern("abba", "dog cat cat dog fish") is False
 
