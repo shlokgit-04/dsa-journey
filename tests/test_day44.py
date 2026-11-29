@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from day44.lc278_first_bad_version import Solution as BadVersion, BAD_VERSION
 from day44.lc153_find_minimum_in_rotated_sorted_array import Solution as FindMin
 from day44.lc290_word_pattern import Solution as WordPattern
+from day44.lc389_find_the_difference import Solution as FindDiff
 
 
 def test_278_first_bad_version():
@@ -46,4 +47,13 @@ def test_290_word_pattern():
     assert sol.wordPattern("abc", "dog cat") is False
     assert sol.wordPattern("a", "dog") is True
     assert sol.wordPattern("abba", "dog cat cat dog fish") is False
+
+def test_389_find_the_difference():
+    sol = FindDiff()
+    assert sol.findTheDifference("abcd", "abcde") == "e"
+    assert sol.findTheDifference("", "y") == "y"
+    assert sol.findTheDifference("a", "aa") == "a"
+    assert sol.findTheDifference("ae", "aea") == "a"
+    # Extra char repeats: the subtraction picks the right count anyway.
+    assert sol.findTheDifference("aabb", "aabbb") == "b"
 
