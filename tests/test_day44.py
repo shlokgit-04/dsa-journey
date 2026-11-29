@@ -7,6 +7,7 @@ from day44.lc278_first_bad_version import Solution as BadVersion, BAD_VERSION
 from day44.lc153_find_minimum_in_rotated_sorted_array import Solution as FindMin
 from day44.lc290_word_pattern import Solution as WordPattern
 from day44.lc389_find_the_difference import Solution as FindDiff
+from day44.lc152_maximum_product_subarray import Solution as MaxProduct
 
 
 def test_278_first_bad_version():
@@ -56,4 +57,16 @@ def test_389_find_the_difference():
     assert sol.findTheDifference("ae", "aea") == "a"
     # Extra char repeats: the subtraction picks the right count anyway.
     assert sol.findTheDifference("aabb", "aabbb") == "b"
+
+def test_152_maximum_product_subarray():
+    sol = MaxProduct()
+    assert sol.maxProduct([2, 3, -2, 4]) == 6
+    assert sol.maxProduct([-2, 0, -1]) == 0
+    assert sol.maxProduct([-2]) == -2
+    # All negatives: even count pairs up, odd count keeps a negative best.
+    assert sol.maxProduct([-2, -3, -4]) == 12
+    assert sol.maxProduct([-2, -3]) == 6
+    assert sol.maxProduct([0, 2]) == 2
+    assert sol.maxProduct([3, -1, 4]) == 4
+    assert sol.maxProduct([2, -5, -2, -4, 3]) == 24
 
