@@ -42,3 +42,4 @@ Started October 18, 2026.
 | Day 42 | LC 977 Squares of a Sorted Array, LC 414 Third Maximum Number, LC 1207 Unique Number of Occurrences | end-pointer squares, dedupe-then-sort, count-list dedupe check | [day42](day42/) |
 | Day 43 | LC 94 Binary Tree Inorder Traversal, LC 111 Minimum Depth of Binary Tree, LC 876 Middle of the Linked List | iterative stack traversal, BFS first-leaf depth, slow/fast middle | [day43](day43/) |
 | Day 44 | LC 278 First Bad Version, LC 153 Find Minimum in Rotated Sorted Array, LC 290 Word Pattern, LC 389 Find the Difference, LC 152 Maximum Product Subarray | bad-boundary bisect, right-end rotated min, two-way bijection, Counter subtraction, running max/min swap | [day44](day44/) |
+| Day 45 | LC 121 Best Time to Buy and Sell Stock, LC 283 Move Zeroes, LC 746 Min Cost Climbing Stairs | running-min profit scan, in-place nonzero compaction, rolling two-step stair DP | [day45](day45/) |
