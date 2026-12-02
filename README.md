@@ -45,3 +45,4 @@ Started October 18, 2026.
 | Day 45 | LC 121 Best Time to Buy and Sell Stock, LC 283 Move Zeroes, LC 746 Min Cost Climbing Stairs | running-min profit scan, in-place nonzero compaction, rolling two-step stair DP | [day45](day45/) |
 
 | Day 46 | LC 205 Isomorphic Strings + LC 572 Subtree of Another Tree + LC 724 Find Pivot Index + LC 3 Longest Substring Without Repeating Characters + LC 338 Counting Bits | two-way char maps, recursive subtree equality, running prefix vs total, last-seen sliding window, i>>1 bit-count DP | [day46](day46) |
+| Day 47 | LC 200 Number of Islands + LC 56 Merge Intervals + LC 139 Word Break | grid flood fill DFS, sort-then-merge sweep, prefix reachability DP | [day47](day47) |
