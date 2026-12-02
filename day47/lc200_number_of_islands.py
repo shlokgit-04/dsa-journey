@@ -4,19 +4,17 @@ class Solution:
             return 0
         rows, cols = len(grid), len(grid[0])
         count = 0
-
-        def sink(r, c):
-            if r < 0 or r >= rows or c < 0 or c >= cols or grid[r][c] != "1":
-                return
-            grid[r][c] = "0"
-            sink(r + 1, c)
-            sink(r - 1, c)
-            sink(r, c + 1)
-            sink(r, c - 1)
-
+        stack = []
         for r in range(rows):
             for c in range(cols):
                 if grid[r][c] == "1":
                     count += 1
-                    sink(r, c)
+                    grid[r][c] = "0"
+                    stack.append((r, c))
+                    while stack:
+                        cr, cc = stack.pop()
+                        for nr, nc in ((cr + 1, cc), (cr - 1, cc), (cr, cc + 1), (cr, cc - 1)):
+                            if 0 <= nr < rows and 0 <= nc < cols and grid[nr][nc] == "1":
+                                grid[nr][nc] = "0"
+                                stack.append((nr, nc))
         return count
