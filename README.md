@@ -46,3 +46,4 @@ Started October 18, 2026.
 
 | Day 46 | LC 205 Isomorphic Strings + LC 572 Subtree of Another Tree + LC 724 Find Pivot Index + LC 3 Longest Substring Without Repeating Characters + LC 338 Counting Bits | two-way char maps, recursive subtree equality, running prefix vs total, last-seen sliding window, i>>1 bit-count DP | [day46](day46) |
 | Day 47 | LC 200 Number of Islands + LC 56 Merge Intervals + LC 139 Word Break | grid flood fill DFS, sort-then-merge sweep, prefix reachability DP | [day47](day47) |
+| Day 48 | LC 34 Find First and Last Position + LC 74 Search a 2D Matrix + LC 680 Valid Palindrome II | biased binary search on both ends, flattened r*c index search, two-pointer with one free deletion | [day48](day48) |
