@@ -48,3 +48,4 @@ Started October 18, 2026.
 | Day 47 | LC 200 Number of Islands + LC 56 Merge Intervals + LC 139 Word Break | grid flood fill DFS, sort-then-merge sweep, prefix reachability DP | [day47](day47) |
 | Day 48 | LC 34 Find First and Last Position + LC 74 Search a 2D Matrix + LC 680 Valid Palindrome II | biased binary search on both ends, flattened r*c index search, two-pointer with one free deletion | [day48](day48) |
 | Day 49 | LC 392 Is Subsequence + LC 11 Container With Most Water + LC 287 Find the Duplicate Number | greedy in-order subsequence match, move-the-shorter-wall two pointers, binary search on value count | [day49](day49) |
+| Day 50 | LC 560 Subarray Sum Equals K + LC 94 Binary Tree Inorder Traversal + LC 198 House Robber | prefix-sum hashmap count, recursive left-node-right concat, rolling take/skip DP | [day50](day50) |
