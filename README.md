@@ -51,3 +51,4 @@ Started October 18, 2026.
 | Day 50 | LC 560 Subarray Sum Equals K + LC 94 Binary Tree Inorder Traversal + LC 198 House Robber | prefix-sum hashmap count, recursive left-node-right concat, rolling take/skip DP | [day50](day50) |
 | Day 51 | LC 48 Rotate Image + LC 448 Disappeared Numbers + LC 5 Longest Palindromic Substring + LC 617 Merge Two Binary Trees + LC 55 Jump Game | transpose-then-reverse rotation, mark-by-negation, expand around center, dual-tree sum walk, greedy farthest reach | [day51](day51) |
 | Day 52 | LC 896 Monotonic Array + LC 383 Ransom Note + LC 91 Decode Ways | dual-pass monotonicity, counter subtraction, rolling two-var decode DP | [day52](day52) |
+| Day 53 | LC 33 Search in Rotated Sorted Array + LC 78 Subsets + LC 322 Coin Change | rotated-array binary search, subset backtracking, bottom-up coin DP | [day53](day53) |
