@@ -1,18 +1,10 @@
-"""LC 206 Reverse Linked List - iterative prev/cur swap."""
-from typing import Optional
+"""LC 206 Reverse Linked List - recursive one-liner (matches the LeetCode submission)."""
 
 
 class ListNode:
     def __init__(self, val=0, next=None):
         self.val = val
         self.next = next
-
-
-def reverse_list(head):
-    prev, cur = None, head
-    while cur:
-        prev, cur.next, cur = cur, prev, cur.next
-    return prev
 
 
 def to_pylist(node):
@@ -30,3 +22,7 @@ def from_pylist(vals):
         cur.next = ListNode(v)
         cur = cur.next
     return dummy.next
+
+
+class Solution:
+    def reverseList(self, head: "ListNode | None", prev: "ListNode | None" = None) -> "ListNode | None": return prev if not head else self.reverseList(head.next, type(head)(head.val, prev))
