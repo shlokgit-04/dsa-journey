@@ -2,7 +2,7 @@
 import random, unittest
 from .lc125_valid_palindrome import valid_palindrome
 from .lc242_valid_anagram import valid_anagram
-from .lc283_move_zeroes import move_zeroes
+from .lc283_move_zeroes import Solution as _S283
 
 class Day56(unittest.TestCase):
     def test_palindrome_random(self):
@@ -26,7 +26,7 @@ class Day56(unittest.TestCase):
             n = rng.randint(0, 25)
             nums = [rng.choice([0, 0, 1, 2, 3, -7]) for _ in range(n)]
             expect = [x for x in nums if x] + [0] * nums.count(0)
-            work = list(nums); move_zeroes(work)
+            work = list(nums); _S283().moveZeroes(work)
             self.assertEqual(work, expect, repr(nums))
 
 if __name__ == '__main__':
