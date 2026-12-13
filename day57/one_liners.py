@@ -12,7 +12,7 @@ class OneLiners:
         ROMAN[a] for a, b in zip(s, s[1:]) if ROMAN[a] < ROMAN[b])
 
     climbStairs = lambda self, n: reduce(
-        lambda p, _: (p[1], p[0] + p[1]), range(n), (1, 1))[1]
+        lambda p, _: (p[1], p[0] + p[1]), range(n - 1), (1, 1))[1]
 
     majorityElement = lambda self, nums: Counter(nums).most_common(1)[0][0]
 
